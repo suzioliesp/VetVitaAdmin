@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>VetVita - Administrador</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#c8e09b">
+
+  
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__logo">
+       <img src="img/logo.png" alt="Logo VetVita" class="logo-img">
+    </div>
+
+
+    <nav class="header__nav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#contato" class="nav-link">Contato</a>
+      <a href="#empresa" class="nav-link">Empresa</a>
+    </nav>
+
+    <div class="header__user">
+    <div class="user-icon">
+    <img src="img/usuario.png" alt="Usuário" class="user-img">
+  </div>
+</div>
+  </header>
+
+  <main>
+
+    <section id="home" class="section hero">
+      <div class="hero__content">
+        <div class="hero__text">
+          <h1>Seu pet em <br> boas patas.</h1>
+          <p>
+            Na VetVita, acreditamos que cada animal merece cuidado, carinho e atenção de qualidade.
+            Nosso hospital veterinário oferece serviços completos, desde consultas e vacinas até
+            cirurgias e exames especializados, garantindo a saúde e o bem-estar do seu pet.
+          </p>
+        </div>
+
+        <div class="hero__image">
+  <img src="img/pet.png" alt="Imagem do pet" class="hero-img">
+</div>
+    </section>
+
+
+    <section id="contato" class="section contact">
+      <div class="contact__content">
+        <div class="contact__left">
+          <h2>Gostaria de nos contatar?</h2>
+          <p class="contact__subtitle">
+            Envie perguntas, sugestões ou críticas por este formulário.
+          </p>
+
+          <div class="contact__card">
+            <form id="contact-form">
+              <label for="mensagem" class="sr-only">Mensagem</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                class="contact__textarea"
+                placeholder="Escreva aqui..."
+              ></textarea>
+
+              <p class="contact__note">
+                Os comentários enviados são anônimos. Nós utilizamos somente para aprimorar nossos
+                serviços e tornar a VetVita cada vez melhor para você!
+              </p>
+
+              <div class="contact__buttons">
+                <button type="submit" class="btn btn-primary">Enviar</button>
+                <button type="button" id="btn-limpar-contato" class="btn btn-secondary">
+                  Limpar
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+       
+      </div>
+    </section>
+
+
+    <section id="empresa" class="section admin">
+      <div class="admin__content">
+        <div class="admin__login">
+          <h2>Entre com sua conta de administrador</h2>
+          <p class="admin__subtitle">
+            Informe seu email e a senha disponibilizada pelo hospital:
+          </p>
+
+          <form id="admin-form">
+            <div class="form-group">
+              <label for="admin-email">Informe seu email:</label>
+              <input type="email" id="admin-email" name="admin-email" />
+            </div>
+
+            <div class="form-group">
+              <label for="admin-senha">Informe a senha disponibilizada pelo hospital:</label>
+              <input type="password" id="admin-senha" name="admin-senha" />
+            </div>
+
+            <div class="admin__buttons">
+              <button type="button" id="btn-entrar-admin" class="btn btn-green">
+                Entrar
+              </button>
+              <button type="button" id="btn-limpar-admin" class="btn btn-outline">
+                Limpar formulário
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="admin__about">
+          <h2>Sobre nossa empresa</h2>
+          <p>
+            A VetVita é um hospital veterinário voltado para o cuidado e bem-estar dos animais
+            de estimação. Oferecemos um atendimento prático e organizado, com agendamento online
+            e acompanhamento fácil do histórico de consultas.
+          </p>
+          <p>
+            Acesse já nosso site de agendamento de consultas clicando no botão abaixo.
+          </p>
+
+          <button type="button" id="btn-agendamentos" class="btn btn-primary">
+            VetVita Agendamentos
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="footer">
+    <div class="footer__content">
+      <div class="footer__social">
+  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+    <img src="img/instagram2.png" alt="Instagram VetVita" class="social-img">
+  </a>
+
+  <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" class="social-icon">
+    <img src="img/whatsapp2.png" alt="WhatsApp VetVita" class="social-img">
+  </a>
+
+  <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon">
+    <img src="img/facebook2.png" alt="Facebook VetVita" class="social-img">
+  </a>
+</div>
+
+      <hr class="footer__divider" />
+
+      <div class="header__logo">
+       <img src="img/logo.png" alt="Logo VetVita" class="logo-img">
+    </div>
+
+      <p class="footer__copy">
+        ©VetVita todos os direitos reservados
+      </p>
+    </div>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>

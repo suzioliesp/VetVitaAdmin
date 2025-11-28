@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Painel VetVita</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header__logo">
+      <img src="img/logo.png" alt="Logo VetVita" class="logo-img">
+    </div>
+    <h1 style="margin-left: 1rem; color: #35511f;">Painel do Veterinário</h1>
+    <button id="logout-btn" class="logout-btn">Encerrar sessão</button>
+  </header>
+
+  <main class="section vet-panel">
+  <h2 id="titulo-vet">Painel do Veterinário</h2>
+  <p id="info-vet">Carregando dados do profissional...</p>
+
+  <div id="consultas-container">
+    <h3>Consultas deste profissional</h3>
+    <div id="lista-consultas" class="consultas-list">
+      <!-- Os cards de consultas serão inseridos via JS -->
+    </div>
+  </div>
+</main>
+
+<script type="module" src="painel-vet.js"></script>
+</body>
+</html>
+
+</body>
+</html>
